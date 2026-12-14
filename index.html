@@ -1,0 +1,449 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saylani Welfare International Trust</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="top-bar">
+            <p>📧 info@saylaniwelfare.com</p>
+            <p>📞 +92 21 111 729 526</p>
+        </div>
+
+        <nav class="navbar">
+            <div class="logo">
+                <img src="https://saylaniwelfare.com/images/logo.png"
+                     alt="Saylani Logo">
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#appeals">Donations</a></li>
+                <li><a href="#blog">Media</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <a href="#donate" class="nav-btn">Donate Now</a>
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+            <span class="tag">Pakistan's Largest Welfare NGO</span>
+
+            <h1>
+                Welcome to <br>
+                <span>Saylani Welfare</span>
+                International Trust
+            </h1>
+
+            <p>
+                We are committed to serving humanity through food,
+                education, healthcare and other welfare services.
+                Together, we can make a positive difference in
+                the lives of those who need help.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#donate" class="primary-btn">DONATE NOW</a>
+                <a href="#about" class="secondary-btn">Learn More →</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=800"
+                 alt="Helping people">
+        </div>
+
+    </section>
+
+
+    <!-- IMPACT BAR -->
+    <section class="impact-bar">
+        <div>
+            <h2>450,000+</h2>
+            <p>People Served Daily</p>
+        </div>
+
+        <div>
+            <h2>1,138+</h2>
+            <p>Areas Covered</p>
+        </div>
+
+        <div>
+            <h2>400,000+</h2>
+            <p>Students Supported</p>
+        </div>
+
+        <div>
+            <h2>250,000+</h2>
+            <p>Meals Every Day</p>
+        </div>
+    </section>
+
+
+    <!-- LIVE APPEALS -->
+    <section class="section" id="appeals">
+
+        <div class="section-heading">
+            <span>OUR INITIATIVES</span>
+            <h2>Live Appeals</h2>
+            <p>Making a difference in the lives of thousands every day.</p>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1469571486292-0ba58a3f068b?w=600"
+                     alt="Welfare">
+
+                <div class="card-content">
+                    <h3>Welfare</h3>
+                    <p>Support welfare initiatives and help families facing hardship.</p>
+                    <a href="#donate">Donate Now →</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=600"
+                     alt="Food">
+
+                <div class="card-content">
+                    <h3>Food Donation</h3>
+                    <p>Help provide free meals to underprivileged families.</p>
+                    <a href="#donate">Donate Now →</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=600"
+                     alt="Medical">
+
+                <div class="card-content">
+                    <h3>Medical</h3>
+                    <p>Support healthcare and medical facilities for everyone.</p>
+                    <a href="#donate">Donate Now →</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=600"
+                     alt="Education">
+
+                <div class="card-content">
+                    <h3>Education</h3>
+                    <p>Help children get quality education and a brighter future.</p>
+                    <a href="#donate">Donate Now →</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- QUICK DONATE -->
+    <section class="donate-section" id="donate">
+
+        <div class="section-heading">
+            <span>MAKE A DIFFERENCE</span>
+            <h2>Quick Donate</h2>
+            <p>Choose your cause and make an impact today.</p>
+        </div>
+
+        <div class="donate-box">
+
+            <div class="donate-options">
+                <button onclick="selectCause('General')">General</button>
+                <button onclick="selectCause('Daily Food')">Daily Food</button>
+                <button onclick="selectCause('Medical')">Medical</button>
+                <button onclick="selectCause('Welfare')">Welfare</button>
+                <button onclick="selectCause('Education')">Education</button>
+            </div>
+
+            <form class="donate-form" onsubmit="donate(event)">
+                <input type="text" id="cause"
+                       value="General" readonly>
+
+                <input type="number" placeholder="Enter Amount (PKR)"
+                       min="1" required>
+
+                <button type="submit">Donate Now →</button>
+            </form>
+
+        </div>
+    </section>
+
+
+    <!-- ABOUT / IMPACT -->
+    <section class="about-section" id="about">
+
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1531206715517-5c0ba140b2b8?w=800"
+                 alt="Community service">
+        </div>
+
+        <div class="about-content">
+            <span>OUR MISSION</span>
+
+            <h2>Serving Humanity With Love</h2>
+
+            <p>
+                Saylani Welfare International Trust is dedicated
+                to helping people through food, education,
+                healthcare and social welfare programs.
+            </p>
+
+            <div class="stats">
+
+                <div>
+                    <h3>1.5M+</h3>
+                    <p>Lives Served Annually</p>
+                </div>
+
+                <div>
+                    <h3>250K+</h3>
+                    <p>People Fed Daily</p>
+                </div>
+
+                <div>
+                    <h3>12,000+</h3>
+                    <p>Families Supported</p>
+                </div>
+
+                <div>
+                    <h3>400K+</h3>
+                    <p>Students Taught</p>
+                </div>
+
+            </div>
+
+            <a href="#donate" class="primary-btn">Be Part of Change</a>
+        </div>
+    </section>
+
+
+    <!-- OUR SERVICES -->
+    <section class="section" id="services">
+
+        <div class="section-heading">
+            <span>OUR INITIATIVES</span>
+            <h2>What We Are Doing</h2>
+            <p>Empowering communities and improving lives.</p>
+        </div>
+
+        <div class="service-grid">
+
+            <div class="service-card">
+                <div class="service-icon">🍲</div>
+                <h3>Dastarkhwan</h3>
+                <p>Free food for people in need.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">💧</div>
+                <h3>Clean Water</h3>
+                <p>Providing safe drinking water.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🏥</div>
+                <h3>Healthcare</h3>
+                <p>Medical care for deserving people.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🎓</div>
+                <h3>Education</h3>
+                <p>Quality education for everyone.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">👴</div>
+                <h3>Old Age Home</h3>
+                <p>Care and support for elderly people.</p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">💻</div>
+                <h3>Vocational Training</h3>
+                <p>Skills and IT education for youth.</p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonial-section">
+
+        <div class="section-heading">
+            <span>OUR TESTIMONIALS</span>
+            <h2>What They Say?</h2>
+            <p>Words from people who appreciate our work.</p>
+        </div>
+
+        <div class="testimonial-card">
+            <div class="user-icon">👤</div>
+
+            <h3>Our Supporters</h3>
+
+            <p>
+                Saylani Welfare Trust is doing remarkable work
+                for humanity. Its commitment to helping people
+                through education, food and healthcare is inspiring.
+            </p>
+
+            <h4>Saylani Supporter</h4>
+            <span>Community Member</span>
+        </div>
+
+    </section>
+
+
+    <!-- BLOG -->
+    <section class="section" id="blog">
+
+        <div class="section-heading">
+            <span>LATEST BLOGS</span>
+            <h2>Our Blogs</h2>
+            <p>Stay updated with our latest activities and stories.</p>
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=600"
+                     alt="Community support">
+
+                <div class="card-content">
+                    <small>December 2026</small>
+                    <h3>Helping Families in Need</h3>
+                    <p>Discover how welfare initiatives support communities.</p>
+                    <a href="#contact">Read More →</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=600"
+                     alt="Education">
+
+                <div class="card-content">
+                    <small>December 2026</small>
+                    <h3>Education for Everyone</h3>
+                    <p>Building a brighter future through education.</p>
+                    <a href="#contact">Read More →</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=600"
+                     alt="Food donation">
+
+                <div class="card-content">
+                    <small>December 2026</small>
+                    <h3>Food for the Needy</h3>
+                    <p>Supporting families with nutritious daily meals.</p>
+                    <a href="#contact">Read More →</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+
+        <h2>Subscribe Our Newsletter</h2>
+
+        <p>Get the latest updates about our welfare activities.</p>
+
+        <form onsubmit="subscribe(event)">
+            <input type="email" placeholder="Enter Your Email" required>
+            <button type="submit">Subscribe</button>
+        </form>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer id="contact">
+
+        <div class="footer-grid">
+
+            <div class="footer-about">
+                <h2>Saylani Welfare</h2>
+
+                <p>
+                    Dedicated to uplifting communities through
+                    food, education, healthcare and social services.
+                </p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#about">About Us</a>
+                <a href="#services">Services</a>
+                <a href="#blog">Blogs</a>
+            </div>
+
+            <div>
+                <h3>Our Services</h3>
+                <a href="#services">Food Donation</a>
+                <a href="#services">Education</a>
+                <a href="#services">Healthcare</a>
+                <a href="#services">Welfare</a>
+            </div>
+
+            <div>
+                <h3>Contact Us</h3>
+                <p>A-25, Bahadurabad Chowrangi, Karachi</p>
+                <p>+92 21 111 729 526</p>
+                <p>info@saylaniwelfare.com</p>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            <p>© 2026 Saylani Welfare Website Design. All Rights Reserved.</p>
+        </div>
+
+    </footer>
+
+
+    <!-- SIMPLE JAVASCRIPT -->
+    <script>
+        function selectCause(name) {
+            document.getElementById("cause").value = name;
+        }
+
+        function donate(event) {
+            event.preventDefault();
+            alert("Thank you for your interest in donating!");
+        }
+
+        function subscribe(event) {
+            event.preventDefault();
+            alert("Thank you for subscribing!");
+        }
+    </script>
+
+</body>
+</html>
